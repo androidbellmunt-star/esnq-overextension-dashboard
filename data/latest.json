@@ -1,53 +1,46 @@
 {
-  "updated_date": "2026-11-20",
+  "updated_date": "2026-12-01",
   "regime": "Red",
   "regime_text": "Backdrop can amplify downside",
   "correction_risk": "Low",
   "action_bias": "Trend allowed",
-  "total_score": 1.0,
+  "total_score": 0.0,
   "state": "Normal",
   "state_class": "green",
   "component_table": [
     {
       "name": "Dispersion",
-      "value": "1 | nq-spread=-0.006",
-      "status": "Hot",
-      "class": "amber"
+      "value": "0 | nq-spread=0.004",
+      "status": "Calm",
+      "class": "green"
     },
     {
       "name": "Extension",
-      "value": "0 | qqq=-0.177%",
+      "value": "0 | qqq=0.105%",
       "status": "Normal",
       "class": "green"
     },
     {
       "name": "Vol",
-      "value": "0 | VXN-VIX=-66.62",
+      "value": "0 | VXN-VIX=-69.25",
       "status": "Contained",
       "class": "green"
     },
     {
       "name": "Leadership",
-      "value": "0 | smh-lead=0.008",
+      "value": "0 | smh-lead=-0.001",
       "status": "Broad",
       "class": "green"
     },
     {
       "name": "Regime",
-      "value": "HYG/IEF=4.4576 | USDJPY=33.12",
+      "value": "HYG/IEF=4.5284 | USDJPY=30.46",
       "status": "Red",
       "class": "green"
     }
   ],
   "history": {
     "dates": [
-      "2026-05-28",
-      "2026-05-29",
-      "2026-06-01",
-      "2026-06-02",
-      "2026-06-03",
-      "2026-06-04",
-      "2026-06-05",
       "2026-06-08",
       "2026-06-09",
       "2026-06-10",
@@ -162,16 +155,16 @@
       "2026-11-13",
       "2026-11-16",
       "2026-11-17",
-      "2026-11-18"
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-27",
+      "2026-11-30"
     ],
     "nq": [
-      77.88,
-      77.96,
-      77.9,
-      77.96,
-      77.75,
-      77.89,
-      77.5,
       77.61,
       77.69,
       77.54,
@@ -286,18 +279,18 @@
       76.94,
       76.73,
       76.63,
-      76.65
+      76.65,
+      76.53,
+      76.33,
+      76.52,
+      76.43,
+      76.52,
+      76.61,
+      76.62
     ],
     "score": [
       0.0,
       0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
       1.0,
       0.0,
       0.0,
@@ -410,7 +403,14 @@
       1.0,
       0.0,
       0.0,
-      1.0
+      1.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
     ]
   }
 }
