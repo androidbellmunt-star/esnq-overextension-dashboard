@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-12-16",
+  "updated_date": "2026-12-19",
   "regime": "Red",
   "regime_text": "Backdrop can amplify downside",
   "correction_risk": "Low",
@@ -10,40 +10,37 @@
   "component_table": [
     {
       "name": "Dispersion",
-      "value": "0 | nq-spread=-0.012",
+      "value": "0 | nq-spread=0.007",
       "status": "Calm",
       "class": "green"
     },
     {
       "name": "Extension",
-      "value": "0 | qqq=-0.058%",
+      "value": "0 | qqq=-0.092%",
       "status": "Normal",
       "class": "green"
     },
     {
       "name": "Vol",
-      "value": "0 | VXN-VIX=-64.44",
+      "value": "0 | VXN-VIX=-71.75",
       "status": "Contained",
       "class": "green"
     },
     {
       "name": "Leadership",
-      "value": "0 | smh-lead=-0.007",
+      "value": "0 | smh-lead=0.008",
       "status": "Broad",
       "class": "green"
     },
     {
       "name": "Regime",
-      "value": "HYG/IEF=4.5527 | USDJPY=31.72",
+      "value": "HYG/IEF=4.3228 | USDJPY=23.53",
       "status": "Red",
       "class": "green"
     }
   ],
   "history": {
     "dates": [
-      "2026-06-24",
-      "2026-06-25",
-      "2026-06-26",
       "2026-06-29",
       "2026-06-30",
       "2026-07-01",
@@ -161,12 +158,13 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
     ],
     "nq": [
-      77.51,
-      77.54,
-      77.49,
       77.67,
       77.63,
       77.62,
@@ -284,12 +282,13 @@
       76.34,
       75.95,
       76.12,
-      76.1
+      76.1,
+      76.07,
+      76.08,
+      76.26,
+      76.04
     ],
     "score": [
-      0.0,
-      0.0,
-      0.0,
       1.0,
       0.0,
       0.0,
@@ -406,6 +405,10 @@
       1.0,
       0.0,
       1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
       0.0,
       0.0
     ]
